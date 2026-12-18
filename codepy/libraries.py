@@ -98,7 +98,7 @@ def get_aksetup_config() -> Config:
         if os.access(fname, os.R_OK):
             filevars: dict[str, str] = {}
 
-            with open(fname) as cf_file:
+            with open(fname, encoding="utf-8") as cf_file:
                 file_contents = cf_file.read()
             exec(compile(file_contents, fname, "exec"), filevars)
 
