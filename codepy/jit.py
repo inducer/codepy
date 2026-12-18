@@ -71,7 +71,7 @@ def extension_file_from_string(
     src_dir = mkdtemp()
 
     source_file = os.path.join(src_dir, source_name)
-    with open(source_file, "w") as outf:
+    with open(source_file, "w", encoding="utf-8") as outf:
         _ = outf.write(str(source_string))
 
     try:
